@@ -9,12 +9,15 @@
 		"vite",
 		"vite-plugin"
 	],
-	"homepage": "https://github.com/doberkofler/vite-plugin-merge-css#readme",
+	"homepage": "https://github.com/doberkofler/vite-plugin-backend-html#readme",
+	"bugs": {
+		"url": "https://github.com/doberkofler/vite-plugin-backend-html/issues"
+	},
 	"license": "MIT",
 	"author": "Dieter Oberkofler",
 	"repository": {
 		"type": "git",
-		"url": "git://github.com/doberkofler/vite-plugin-merge-css.git"
+		"url": "git+https://github.com/doberkofler/vite-plugin-backend-html.git"
 	},
 	"files": [
 		"dist"
