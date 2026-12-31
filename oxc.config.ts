@@ -141,6 +141,8 @@ export const linter = defineConfig({
 		'react/jsx-filename-extension': 'off',
 		'react/react-in-jsx-scope': 'off',
 		'vitest/no-importing-vitest-globals': 'off',
+		'vitest/padding-around-all': 'off',
+		'vitest/padding-around-expect-groups': 'off',
 		'vitest/prefer-describe-function-title': 'off',
 		'vitest/prefer-to-be-falsy': 'off',
 		'vitest/prefer-to-be-truthy': 'off', // FIXME: Conflict Detected: prefer-strict-boolean-matchers enforces toBe(true), but prefer-to-be-truthy enforces toBeTruthy().
@@ -160,6 +162,7 @@ export const linter = defineConfig({
 				'typescript/no-unsafe-type-assertion': 'off',
 				'typescript/no-explicit-any': 'off',
 				'typescript/no-unsafe-assignment': 'off',
+				'typescript/no-unsafe-class-instance-assignment': 'off',
 				'typescript/no-unsafe-member-access': 'off',
 			},
 		},
