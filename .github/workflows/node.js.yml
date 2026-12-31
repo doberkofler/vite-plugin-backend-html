@@ -40,7 +40,7 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - run: pnpm run ci
+      - run: pnpm run verify
 
       - name: Coveralls
         uses: coverallsapp/github-action@v2

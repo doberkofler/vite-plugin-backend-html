@@ -32,7 +32,7 @@
 		"lint": "oxlint",
 		"format": "oxfmt --write",
 		"format:check": "oxfmt --check",
-		"ci": "pnpm run typecheck && pnpm run lint && pnpm run format:check && pnpm run build && pnpm run test",
+		"verify": "pnpm run typecheck && pnpm run lint && pnpm run format:check && pnpm run build && pnpm run test",
 		"dev": "tsdown --watch",
 		"build": "tsdown",
 		"test": "vitest run --coverage",
