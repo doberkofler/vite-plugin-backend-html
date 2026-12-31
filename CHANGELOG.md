@@ -1,3 +1,9 @@
+## [0.2.3](https://github.com/doberkofler/vite-plugin-backend-html/compare/v0.2.2...v0.2.3) (2026-12-31)
+
+### Bug Fixes
+
+* correct repository metadata and changelog links ([f2092e7](https://github.com/doberkofler/vite-plugin-backend-html/commit/f2092e7015116219c7ae0cbf94c6715d0803bed4))
+
 ## [0.2.2](https://github.com/doberkofler/vite-plugin-backend-html/compare/v0.2.1...v0.2.2) (2026-11-19)
 
 ## [0.2.1](https://github.com/doberkofler/vite-plugin-backend-html/compare/v0.2.0...v0.2.1) (2026-04-17)
